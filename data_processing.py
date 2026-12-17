@@ -11,7 +11,7 @@ import pandas as pd
 
 
 # Fallback URL for cloud deployment (GitHub Raw URL)
-DEFAULT_DATA_URL = ""
+DEFAULT_DATA_URL = "https://raw.githubusercontent.com/Fil054/ecommerce-sales-analytics/refs/heads/main/E-Commerce%20Sales%20Data.csv"
 
 
 def load_raw_data(filepath="E-Commerce Sales Data.csv", data_url=DEFAULT_DATA_URL):
