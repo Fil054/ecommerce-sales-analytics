@@ -3,7 +3,7 @@
 **Author:** Filippo Spinelli  
 **Student number:** K-19090  
 **Course:** Python and SQL — Individual project  
-**Live Streamlit application:**   
+**Live Streamlit application:**  https://ecommerce-sales-analytics-luuwybu4b7cfjevtjalpie.streamlit.app/
 **Direct external dataset link:**  https://raw.githubusercontent.com/Fil054/ecommerce-sales-analytics/refs/heads/main/E-Commerce%20Sales%20Data.csv
 
 ---
