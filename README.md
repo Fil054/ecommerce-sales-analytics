@@ -4,7 +4,7 @@
 **Student number:** K-19090  
 **Course:** Python and SQL — Individual project  
 **Live Streamlit application:**   
-**Direct external dataset link:**   
+**Direct external dataset link:**  https://raw.githubusercontent.com/Fil054/ecommerce-sales-analytics/refs/heads/main/E-Commerce%20Sales%20Data.csv
 
 ---
 
